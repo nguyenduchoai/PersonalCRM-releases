@@ -28,7 +28,7 @@ Tệp `release-manifest.json` dành cho tính năng tự cập nhật của app,
 1. Giải nén cả thư mục, giữ các tệp nằm cạnh nhau, rồi mở **PersonalCRM.exe**.
 2. Nếu hiện "Windows protected your PC": bấm **More info**, chọn **Run anyway**. App chưa có chứng chỉ ký.
 3. Nếu Windows Firewall hỏi quyền mạng: chỉ cho phép trên mạng riêng khi bạn dùng hộp Callbox qua Wi-Fi, còn lại chọn **Cancel**.
-4. Một cửa sổ dòng lệnh màu đen mở cùng app. Đừng đóng cửa sổ đó khi đang dùng.
+4. Đóng cửa sổ thì app vẫn chạy nền; mở PersonalCRM lần nữa để hiện lại. Muốn tắt hẳn: vào **Cài đặt**, bấm **Thoát PersonalCRM**.
 
 Máy cần có [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). Windows 11 đã có sẵn.
 
